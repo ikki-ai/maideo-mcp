@@ -34,6 +34,12 @@ Lets any MCP-compatible AI agent (Claude Desktop, Claude Code, ChatGPT desktop, 
 
 Listed in the official MCP Registry as `fr.maideo/booking`.
 
+## Glama
+
+[![maideo-mcp MCP server](https://glama.ai/mcp/servers/ikki-ai/maideo-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ikki-ai/maideo-mcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/ikki-ai/maideo-mcp) you can browse the tools, check the quality score and try the server online with the MCP Inspector.
+
 ## Install (local stdio)
 
 ```bash

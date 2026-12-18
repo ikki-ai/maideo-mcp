@@ -1,8 +1,9 @@
 {
   "name": "@maideo/mcp",
-  "version": "0.2.0",
-  "description": "Official MCP server for the Maideo Agent API — book home cleaning services in France end-to-end",
+  "version": "0.3.0",
+  "description": "Official MCP server for the Maideo Agent API — book home cleaning services in France end-to-end (remote: https://api.maideo.fr/public/agent/mcp)",
   "type": "module",
+  "mcpName": "fr.maideo/booking",
   "main": "src/index.js",
   "bin": {
     "maideo-mcp": "src/index.js"

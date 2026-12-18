@@ -22,7 +22,19 @@ Lets any MCP-compatible AI agent (Claude Desktop, Claude Code, ChatGPT desktop, 
 | `enroll_avance_immediate` | Submit URSSAF enrollment (IBAN + identity) |
 | `get_booking_status` | Poll status (order, worker, URSSAF) |
 
-## Install
+## Remote server (recommended, nothing to install)
+
+`https://api.maideo.fr/public/agent/mcp` — Streamable HTTP, no API key.
+
+- **Claude** (claude.ai, Desktop, mobile): Settings → Connectors → Add custom connector → paste the URL.
+- **ChatGPT**: Settings → Apps & Connectors → Create (developer mode) → paste the URL.
+- **Gemini CLI**: `gemini mcp add --transport http maideo https://api.maideo.fr/public/agent/mcp`
+- **Claude Code**: `claude mcp add --transport http maideo https://api.maideo.fr/public/agent/mcp`
+- Any MCP client: point it at the URL above.
+
+Listed in the official MCP Registry as `fr.maideo/booking`.
+
+## Install (local stdio)
 
 ```bash
 npm install -g @maideo/mcp
